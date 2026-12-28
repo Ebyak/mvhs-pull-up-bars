@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>MVHS pull-up bars</title>
+<meta name="description" content="A student proposal for pull-up bars, monkey bars and parallel bars next to the basketball courts at Mountain View High School. Three possible spots, in 3D.">
+<meta property="og:type" content="website"><meta property="og:title" content="Pull-up bars for MVHS"><meta property="og:description" content="A student proposal: three spots, a 3D model and an early cost estimate."><meta property="og:url" content="https://ebyak.github.io/mvhs-pull-up-bars/"><meta property="og:image" content="https://ebyak.github.io/mvhs-pull-up-bars/img/hero.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1d19);--ink:light-dark(#1c1f1b,#f4f3ee);--dim:light-dark(#565b54,#b9bdb4);--line:light-dark(#d8dad5,#41463f);--gold:#ffc40c;--black:#0b0c0a;--char:#232823;--text:light-dark(#1c1f1b,#ffc40c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,"Avenir Next","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5vw,56px)}h2{font-size:clamp(29px,3.6vw,42px)}h3{font-size:20px;line-height:1.25}p{margin:0;max-width:62ch}img{display:block;max-width:100%}a{color:inherit}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:6px;background:var(--gold);color:var(--black);font:800 17px/1.2 Nunito,system-ui,sans-serif;text-decoration:none;border:2px solid var(--gold);cursor:pointer}.btn:hover{background:#ffd54d;border-color:#ffd54d}
+.btn.line{background:none;color:#fff;border-color:#fff}.btn.line:hover{background:#fff;color:var(--black)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.note{background:var(--gold);color:var(--black);text-align:center;padding:7px 16px;font-size:15px;font-weight:600}.note p{margin:auto}
+header{position:sticky;top:0;z-index:20;background:var(--char);color:#fff}header .in{display:flex;align-items:center;gap:8px 28px;padding:10px max(5vw,16px);max-width:none}
+.mark{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;line-height:1.1;text-decoration:none;margin-right:auto}.mark svg{width:42px;height:38px;flex:none}
+nav{display:flex;gap:2px}nav a{padding:12px 13px;text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap;border-radius:6px}nav a:hover{color:var(--gold)}
+@media(max-width:820px){header .in{flex-wrap:wrap;padding-bottom:0}nav{width:calc(100% + 32px);margin:0 -16px;padding:0 6px;overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:10px 11px}html{scroll-padding-top:112px}}
+</style>
+<div class="note"><p>Student proposal. This is not an official Mountain View High School website.</p></div>
+<header><div class="in"><a class="mark" href="#top"><svg viewBox="0 0 42 38" aria-hidden="true"><path d="M7 37V5M35 37V5" stroke="#fff" stroke-width="5"/><path d="M7 11H35" stroke="#ffc40c" stroke-width="4"/><path d="M4 3h6M32 3h6" stroke="#ffc40c" stroke-width="5"/></svg><span>Pull-up bars for MVHS</span></a>
+<nav aria-label="Sections"><a href="#places">Three spots</a><a href="#view">3D view</a><a href="#bars">The bars</a><a href="#cost">Cost</a></nav></div></header>
+
+<style>
+.hero{background:var(--black);color:#fff;display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);position:relative;overflow:hidden}
+.hero .t{padding:clamp(48px,7vw,110px) 20px clamp(70px,8vw,120px) max(5vw,16px);display:grid;gap:22px;align-content:center;position:relative;z-index:1}.hero p{font-size:20px;line-height:1.45;color:#dcdcd6;max-width:34ch}.hero .b{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero .i{position:relative;clip-path:polygon(13% 0,100% 0,100% 100%,0 100%)}.hero .i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:34% 60%}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:clamp(26px,4vw,58px);background:var(--gold);clip-path:polygon(0 0,100% 72%,100% 100%,0 100%);z-index:2}
+.slope{margin-top:-2px;position:relative;z-index:3;height:clamp(22px,3.4vw,48px);background:var(--gold);clip-path:polygon(0 0,100% 0,100% 100%,0 24%)}
+@media(max-width:760px){.hero{display:block}.hero .t{padding:38px 16px 28px}.hero .i{height:62vw;min-height:250px;clip-path:polygon(0 9%,100% 0,100% 100%,0 100%)}.hero .i img{object-position:40% 62%}.hero p{max-width:none}}
+</style>
+<main id="top"><section class="hero"><div class="t"><h1>Pull-up bars next to the basketball courts</h1><p>An idea for Mountain View High School: an outdoor place to train, free for every student. There are three spots where it could go.</p><div class="b"><a class="btn" href="#view">Look around in 3D</a><a class="btn line" href="#places">See the three spots</a></div></div><div class="i"><img src="img/hero.jpg" alt="Computer model of the proposed pull-up station and parallel bars on dark rubber with a gold border, beside the courts and the track fence"></div></section><div class="slope"></div>
+
+<style>
+.places h2{margin-bottom:28px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(20px,2.6vw,34px)}
+.three a{display:grid;grid-template-rows:auto auto 1fr;gap:14px;text-decoration:none;border-radius:8px}.three .im{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:3/2;background:#777}.three img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.three a:hover img{transform:scale(1.03)}
+.three .im b{position:absolute;left:0;top:0;width:46px;height:46px;display:grid;place-items:center;background:var(--gold);color:var(--black);font-size:23px;font-weight:800;border-radius:0 0 8px 0}
+.three h3{font-size:22px}.three p{color:var(--dim)}.three p+p{margin-top:8px}.three .go{align-self:end;color:var(--ink);font-weight:800;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px}
+@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}.three a{max-width:560px}}
+</style>
+<section class="band places" id="places"><div class="in"><h2>Three spots where it could go</h2>
+<div class="three">
+<a href="#view" data-spot="1"><div class="im"><img src="img/spot1.jpg" alt="Model of spot 1: the bars on the gravel next to the lunch tables"><b>1</b></div><h3>Where the gravel tables are</h3><div><p>Next to the lunch tables and right on the walkway.</p><p>Two picnic tables and a trash bin would need a new place.</p></div><span class="go">See spot 1 in 3D</span></a>
+<a href="#view" data-spot="2"><div class="im"><img src="img/spot2.jpg" alt="Model of spot 2: the bars on the gravel along the track fence"><b>2</b></div><h3>By the track fence</h3><div><p>An empty corner of gravel, with the fence behind it and the track next door.</p><p>Only two trash bins would need to move.</p></div><span class="go">See spot 2 in 3D</span></a>
+<a href="#view" data-spot="3"><div class="im"><img src="img/spot3.jpg" alt="Model of spot 3: the bars on the empty bed past the end of the last basketball court"><b>3</b></div><h3>Beside the basketball courts</h3><div><p>An empty bed past the end of the last court. No tables or bins to move.</p><p>It is about 2 ft from the court line, and there is a drain close by to check first.</p></div><span class="go">See spot 3 in 3D</span></a>
+</div></div></section>
+
+<style>
+.view{background:var(--black);color:#fff;padding-top:clamp(56px,7vw,100px);padding-bottom:clamp(40px,5vw,70px);position:relative;clip-path:polygon(0 0,100% clamp(20px,3vw,44px),100% 100%,0 100%)}
+.view .h{display:flex;flex-wrap:wrap;gap:10px 40px;align-items:end;justify-content:space-between;margin-bottom:24px}.view .h p{color:#d3d4cd;max-width:46ch}
+#stage{position:relative;height:min(68vh,660px);min-height:420px;border-radius:8px;overflow:hidden;background:#3b3e3a url(img/spot1.jpg) center/cover}#cv{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;outline-offset:-4px;opacity:0;transition:opacity .5s}#stage.on #cv{opacity:1}
+#load{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);background:#0b0c0ae6;padding:12px 18px;border-radius:8px;width:250px;font-size:15px;font-weight:600;text-align:center}#load i{display:block;height:5px;background:#474b45;margin-top:8px;border-radius:3px;overflow:hidden}#load b{display:block;height:100%;width:0;background:var(--gold)}.on #load{display:none}#load.bad i{display:none}
+#tip{position:absolute;left:50%;top:18px;transform:translateX(-50%);background:#0b0c0ad9;padding:9px 16px;border-radius:8px;font-size:15px;font-weight:600;pointer-events:none;opacity:0;transition:opacity .4s;text-align:center;width:max-content;max-width:calc(100% - 32px)}#stage.on #tip.show{opacity:1}
+.spots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}.spots button{display:flex;align-items:center;gap:12px;min-height:54px;padding:8px 16px 8px 8px;font:800 17px/1.2 Nunito,system-ui,sans-serif;text-align:left;color:#fff;background:#262a25;border:2px solid #262a25;border-radius:6px;cursor:pointer}.spots button:hover{border-color:#6d7269}.spots b{flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:4px;background:#0b0c0a;font-size:19px}
+.spots button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--black)}.spots button[aria-pressed=true] b{color:var(--gold)}
+@media(max-width:600px){.spots button{flex-direction:column;gap:6px;padding:9px 6px;font-size:15px;text-align:center}}
+.cams{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}.cams button{font:600 16px/1.2 Nunito,system-ui,sans-serif;color:#fff;background:#262a25;border:2px solid #262a25;border-radius:6px;min-height:46px;padding:8px 18px;cursor:pointer}.cams button:hover{border-color:#6d7269}.cams button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--black);font-weight:800}
+#reset{margin-left:auto;background:none;border-color:#6d7269}#reset[hidden]{display:none}
+#turn{position:absolute;left:0;top:0;min-height:44px;padding:6px 16px 6px 12px;border:0;border-radius:22px;background:var(--gold);color:var(--black);font:800 16px/1 Nunito,system-ui,sans-serif;display:flex;gap:7px;align-items:center;cursor:pointer;box-shadow:0 3px 12px #0007}#turn[hidden]{display:none}#turn svg{width:22px;height:22px}
+@media(max-width:600px){#stage{height:62vh;min-height:380px;margin:0 -16px;border-radius:0}.cams button{flex:1 1 auto;padding:8px 12px}#reset{flex:1 1 100%;margin:0}}
+</style>
+<section class="band view" id="view"><div class="in"><div class="h"><h2>Look around in 3D</h2><p>Drag to turn the view. Hold the right mouse button or use two fingers to move around. Drag the bars to try them in another place.</p></div>
+<div class="spots" role="group" aria-label="Choose a spot"><button data-spot="1" aria-pressed="true"><b>1</b>Gravel tables</button><button data-spot="2" aria-pressed="false"><b>2</b>Track fence</button><button data-spot="3" aria-pressed="false"><b>3</b>Beside the courts</button></div>
+<div id="stage"><canvas id="cv" tabindex="0" role="img" aria-label="3D model of the site with the pull-up station and parallel bars. Arrow keys turn the view."></canvas><div id="tip" class="show">Drag to look around</div><button id="turn" hidden><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11a7 7 0 1 1-2.2-5.1"/><path d="M16.5 1.8v4.4h-4.4"/></svg>Turn</button><div id="load" role="status"><span id="lt">Loading the 3D model</span><i><b id="bar"></b></i></div></div>
+<div class="cams"><button data-v="above" aria-pressed="true">From above</button><button data-v="walk" aria-pressed="false">From the walkway</button><button data-v="tables" aria-pressed="false">From the tables</button><button data-v="under" aria-pressed="false">Under the bars</button><button id="reset" hidden>Put everything back</button></div>
+</div></section>
+
+<style>
+.bars{background:var(--gold);color:var(--black)}.bars .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 60px;align-items:end;margin-bottom:26px}.bars p{max-width:52ch}.bars a{white-space:nowrap}
+.draw{display:grid;grid-template-columns:minmax(0,7.2fr) minmax(0,2.9fr);gap:0;align-items:end}.draw figure{margin:0}.draw svg{display:block;width:100%;overflow:visible}.draw figcaption{background:var(--char);color:#fff;padding:18px 20px;height:100%}.draw figcaption p{color:#dadbd4;font-size:16px;margin-top:4px}.draw figure:first-child figcaption{padding-left:max(20px,0px);border-radius:0 0 0 8px}.draw figure:last-child figcaption{border-radius:0 0 8px 0;border-left:2px solid #4a4f48}
+.draw figure{display:grid;grid-template-rows:1fr auto;height:100%}.draw svg{align-self:end}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 44px;margin-top:38px}.facts h3{margin-bottom:4px}
+@media(max-width:760px){.bars .top,.facts{grid-template-columns:minmax(0,1fr)}.draw{grid-template-columns:minmax(0,1fr);gap:26px}.draw figcaption,.draw figure:first-child figcaption,.draw figure:last-child figcaption{border-radius:0 0 8px 8px;border:0}}
+</style>
+<section class="band bars" id="bars"><div class="in"><div class="top"><h2>Six pull-up bars, two monkey bars, one set of parallel bars</h2><p>The bars sit at different heights, so shorter and taller students can both use them. The person in the drawing is 5 ft 9 in tall.</p></div>
+<div class="draw"><figure><svg id="s1" role="img" aria-label="Side view of the pull-up station, 21 feet long. Pull-up bars at 5 ft 11 in, 6 ft 11 in, 7 ft 5 in and 7 ft 10 in. Monkey bars at 7 ft 1 in and 8 ft."></svg><figcaption><h3>Pull-up station</h3><p>21 ft long. Pull-ups, chin-ups, hanging leg raises, monkey bars. Model: <a href="https://www.kengurupro.us/equipments/k-003-classic-two-level-monkey-bars-and-six-pull-up-bars/">Kenguru Pro K-003</a>.</p></figcaption></figure><figure><svg id="s2" role="img" aria-label="Side view of the parallel bars, 6 ft 6 in long and 4 ft 3 in high"></svg><figcaption><h3>Parallel bars</h3><p>6 ft 6 in long. Dips, L-sits, push-ups. Model: <a href="https://www.kengurupro.us/equipments/k-010-standard-parallel-bars/">Kenguru Pro K-010</a>.</p></figcaption></figure></div>
+<div class="facts"><div><h3>Soft ground</h3><p>About 855 sq ft of rubber covers the whole landing area shown on the maker’s drawings.</p></div><div><h3>Nothing to catch on</h3><p>The clamps are rounded, and the bolt heads sit inside them.</p></div><div><h3>Safety standard</h3><p>The station’s drawing lists TÜV testing to the European standard EN 16630. The US one, ASTM F3101, still has to be confirmed.</p></div></div>
+</div></section>
+
+<style>
+.cost{--c0:var(--gold);--c1:#c08f00;--c2:#8f6b06;--c3:light-dark(#232823,#f4f3ee);--c4:#8b8f88;--c5:light-dark(#c3c6bf,#565b54)}
+.cost .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"ring text";align-items:center;gap:28px clamp(28px,5vw,72px)}.cost .l{grid-area:text;display:grid;gap:16px;align-content:start}
+.ring{grid-area:ring}.ring svg{display:block;width:100%;overflow:visible}.ring path{fill:none}.ring text{fill:var(--ink);font-family:Nunito,system-ui,sans-serif;font-weight:600}.ring .p{font-weight:800}.ring .m{fill:var(--dim)}.cost .l p{color:var(--dim)}.cost .l p strong{color:var(--ink)}
+.cost [data-k]{transition:opacity .2s}.cost:has(.on) [data-k]:not(.on){opacity:.3}
+
+@media(max-width:760px){.cost .in{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "ring"}}
+</style>
+<section class="band cost" id="cost"><div class="in"><div class="l"><h2>What it could cost</h2><p><strong>This is an early estimate for both sets, not a quote.</strong> It comes from public prices and similar projects. The real price could land between $49,000 and $152,000.</p></div><div class="ring"><svg id="ring" role="img"></svg></div>
+</div></section>
+
+<style>
+footer{background:var(--black);color:#d5d6cf;font-size:15.5px}footer .in{display:grid;align-items:center;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px 60px}footer p+p{margin-top:8px}footer strong{color:#fff}footer .btn{justify-self:end;align-self:start}
+@media(max-width:860px){footer .in{grid-template-columns:minmax(0,1fr)}footer .btn{justify-self:start}}
+</style>
+</main>
+<footer class="band" style="padding-block:38px"><div class="in"><div><p><strong>Made by an MVHS student.</strong> This is only a proposal.</p></div><a class="btn" href="#view">Back to the 3D view</a></div></footer>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const cost=[['Rubber ground',23.9],['Equipment, shipping and tax',15],['Digging, posts and assembly',14],['Reserve and insurance',12.1],['Edges, testing and site setup',11.3],['Ground prep and concrete',8.8]];
+// one ring = the whole sum, each slice is its share with its name and price right beside it
+const usd=v=>'$'+Math.round(v*1000).toLocaleString('en-US'),sum=cost.reduce((a,c)=>a+c[1],0);
+const wideL=['Rubber ground','Equipment,|shipping and tax','Digging, posts and assembly','Reserve and|insurance','Edges, testing|and site setup','Ground prep and concrete'],slimL=['Rubber|ground','Equipment,|shipping|and tax','Digging, posts and assembly','Reserve and|insurance','Edges,|testing and|site setup','Ground prep and concrete'];
+$('ring').setAttribute('aria-label','About $85,000 all together, rounded. '+cost.map(([n,v])=>n+': '+usd(v)).join('. '));
+let ringW=0;
+const drawRing=()=>{const svg=$('ring'),w=svg.parentNode.clientWidth;if(!w||w===ringW)return;ringW=w;
+ const slim=w<520,fs=slim?13.5:17,ps=slim?16:20,lh=slim?17:22,g=slim?8:14,R=slim?Math.max(72,Math.min(130,(w-172)/2)):Math.min(165,(w-300)/2),sw=R*.3,r=R-sw/2,cx=w/2,cy=R+g+2*lh+4,h=cy*2;
+ const pt=t=>{const a=t/sum*2*Math.PI;return `${(cx+r*Math.sin(a)).toFixed(2)} ${(cy-r*Math.cos(a)).toFixed(2)}`};let at=0,o='';
+ cost.forEach(([,v],i)=>{const a=(at+v/2)/sum*2*Math.PI,s=Math.sin(a),c=Math.cos(a),lines=[...(slim?slimL:wideL)[i].split('|'),usd(v)],H=lines.length*lh;let x,top,anchor;
+  if(Math.abs(s)<.35){anchor='middle';x=cx+R*s;top=c>0?cy-R-g-H:cy+R+g}
+  else{top=cy-R*c-H/2;const near=top>cy?top-cy:top+H<cy?cy-top-H:0;anchor=s>0?'start':'end';x=cx+Math.sign(s)*(Math.sqrt(Math.max(0,R*R-near*near))+g)}
+  o+=`<g data-k="${i}"><path d="M${pt(at+.25)}A${r} ${r} 0 0 1 ${pt(at+v-.25)}" stroke-width="${sw}" style="stroke:var(--c${i})"/><text text-anchor="${anchor}" font-size="${fs}">${lines.map((l,j)=>`<tspan x="${x.toFixed(1)}" y="${(top+(j+.78)*lh).toFixed(1)}"${j===lines.length-1?` class="p" font-size="${ps}"`:''}>${l}</tspan>`).join('')}</text></g>`;at+=v});
+ const ms=Math.max(13,R*.1);
+ o+=`<text class="p" text-anchor="middle" x="${cx}" y="${cy}" font-size="${R*.29}">$85,000</text><text class="m" text-anchor="middle" font-size="${ms}"><tspan x="${cx}" y="${cy+ms*1.5}">all together,</tspan><tspan x="${cx}" y="${cy+ms*2.7}">rounded</tspan></text>`;
+ svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=o};
+drawRing();new ResizeObserver(drawRing).observe($('ring').parentNode);
+const sec=$('cost'),lit=e=>{const k=e?.target.closest('[data-k]')?.dataset.k;sec.querySelectorAll('[data-k]').forEach(x=>x.classList.toggle('on',x.dataset.k===k))};
+sec.addEventListener('pointerover',e=>{if(e.pointerType==='mouse')lit(e)});sec.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')lit()});sec.addEventListener('click',lit);
+// side views, drawn to scale from the factory drawings (millimetres)
+const ft=m=>{const i=Math.round(m/25.4);return Math.floor(i/12)+'′'+(i%12?i%12+'″':'')};
+function side(svg,len,posts,H,bars,person,mm){const w=svg.clientWidth;if(!w)return;const k=w/(len+mm*2),h=(H+350)*k+22,X=x=>(x+mm)*k,Y=y=>h-y*k;let o='';
+ const R=(x,y,a,b,f,r=0)=>`<rect x="${X(x)}" y="${Y(y)}" width="${a*k}" height="${b*k}" rx="${r*k}" fill="${f}"/>`;
+ if(person!=null){const p=person;o+=`<g fill="#c08f00"><circle cx="${X(p)}" cy="${Y(1640)}" r="${112*k}"/><path d="M${X(p-215)} ${Y(1330)}q0 ${-150*k} ${150*k} ${-150*k}h${130*k}q${150*k} 0 ${150*k} ${150*k}v${560*k}h${-85*k}v${-470*k}h${-20*k}v${1240*k}h${-105*k}v${-690*k}h${-20*k}v${690*k}h${-105*k}v${-1240*k}h${-20*k}v${470*k}h${-85*k}z"/></g>`}
+ for(const[a,b,y,t]of bars){const x0=posts[a],x1=posts[b];if(a===b){o+=`<circle cx="${X(x0)}" cy="${Y(y)}" r="${Math.max(4.5,40*k)}" fill="#fff" stroke="#0b0c0a" stroke-width="2.5"/>`;continue}
+  o+=t?`<line x1="${X(x0)}" x2="${X(x1)}" y1="${Y(y)}" y2="${Y(y)}" stroke="#0b0c0a" stroke-width="${Math.max(4,44*k)}"/>`+[1,2,3,4,5].map(i=>`<circle cx="${X(x0+(x1-x0)*i/6)}" cy="${Y(y)}" r="${Math.max(2,15*k)}" fill="#ffc40c"/>`).join(''):`<line x1="${X(x0)}" x2="${X(x1)}" y1="${Y(y)}" y2="${Y(y)}" stroke="#0b0c0a" stroke-width="${Math.max(3.5,36*k)}"/>`}
+ for(const x of posts){o+=R(x-54,H,108,H,'#6b6f68')+R(x-54,H,40,H,'#8b8f88')+R(x-57,H+50,114,112,'#0b0c0a',30)}
+ for(const[a,b,y]of bars)if(a!==b)for(const x of[posts[a],posts[b]])o+=R(x-84,y+24,168,48,'#0b0c0a',14);
+ for(const[a,b,y]of bars)if(a===b)o+=`<circle cx="${X(posts[a])}" cy="${Y(y)}" r="${Math.max(4.5,42*k)}" fill="#fff" stroke="#0b0c0a" stroke-width="2.5"/>`;
+ o+=`<g font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="${w<520?13:16}" text-anchor="middle" fill="#0b0c0a">`;
+ for(const[a,b,y,t]of bars)o+=a===b?`<text x="${X(posts[a])}" y="${Y(H)-(w<520?12:16)}">${ft(y)}</text>`:`<text x="${X((posts[a]+posts[b])/2)}" y="${w<520&&y===1800?Y(y)+17:Y(y)-(w<520?7:10)}">${ft(y)}</text>`;
+ svg.setAttribute('height',h);svg.innerHTML=o+'</g>'}
+const P=[0,1308,3174,5040,6348],draw=()=>{const a=$('s1'),b=$('s2');side(a,6348,P,2600,[[0,1,2250],[0,1,1800],[1,2,2150,1],[2,3,2450,1],[3,4,2100],[3,4,1800],[0,0,2400],[4,4,2400]],2241,210);
+ const wide=innerWidth>760,m=wide?((b.clientWidth/(a.clientWidth/6768))-1866)/2:2451;side(b,1866,[0,1866],1500,[[0,1,1300]],null,m)};
+new ResizeObserver(draw).observe($('s1'));document.fonts?.ready.then(draw);
+// the three spots: the cards and the buttons above the model pick the same thing
+window.__spot=1;document.querySelectorAll('[data-spot]').forEach(b=>b.addEventListener('click',()=>{const k=+b.dataset.spot;window.__spot=k;
+ document.querySelectorAll('.spots button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.spot===k));$('stage').style.backgroundImage=`url(img/spot${k}.jpg)`;dispatchEvent(new CustomEvent('spot',{detail:k}))}));
+// the 3D part is heavy, so it starts only when its section is close
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();const f=()=>{$('load').className='bad';$('lt').textContent='The 3D model did not load. Reload the page to try again.'},s=document.createElement('script');s.src='models.js';s.onerror=f;s.onload=()=>import('./scene.js').catch(f);document.body.append(s)}},{rootMargin:'700px 0px'});io.observe($('stage'));
+}
+</script>
+</body></html>

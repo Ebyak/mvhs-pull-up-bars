@@ -125,7 +125,7 @@ new ResizeObserver(draw).observe($('s1'));document.fonts?.ready.then(draw);
 window.__spot=1;document.querySelectorAll('[data-spot]').forEach(b=>b.addEventListener('click',()=>{const k=+b.dataset.spot;window.__spot=k;
  document.querySelectorAll('.spots button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.spot===k));$('stage').style.backgroundImage=`url(img/spot${k}.jpg)`;dispatchEvent(new CustomEvent('spot',{detail:k}))}));
 // the 3D part is heavy, so it starts only when its section is close
-const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();const f=()=>{$('load').className='bad';$('lt').textContent='The 3D model did not load. Reload the page to try again.'},s=document.createElement('script');s.src='models.js';s.onerror=f;s.onload=()=>import('./scene.js').catch(f);document.body.append(s)}},{rootMargin:'700px 0px'});io.observe($('stage'));
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();const f=()=>{$('load').className='bad';$('lt').textContent='The 3D model did not load. Reload the page to try again.'},s=document.createElement('script');s.src='js/models.js';s.onerror=f;s.onload=()=>import('./js/scene.js').catch(f);document.body.append(s)}},{rootMargin:'700px 0px'});io.observe($('stage'));
 }
 </script>
 </body></html>

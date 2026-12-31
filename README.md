@@ -17,6 +17,6 @@ The location and the price are not decided yet.
 
 ## Contact
 
-Lenar, [lkhus7399@gmail.com](mailto:lkhus7399@gmail.com)
+Lenar Khusiainov, [lkhus7399@gmail.com](mailto:lkhus7399@gmail.com)
 
 *This is a student project, not an official Mountain View High School website.*

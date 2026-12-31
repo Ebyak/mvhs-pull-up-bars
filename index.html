@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>MVHS pull-up bars</title>
 <meta name="description" content="A student proposal for pull-up bars, monkey bars and parallel bars next to the basketball courts at Mountain View High School. Three possible spots, in 3D.">
-<meta property="og:type" content="website"><meta property="og:title" content="Pull-up bars for MVHS"><meta property="og:description" content="A student proposal: three spots, a 3D model and an early cost estimate."><meta property="og:url" content="https://ebyak.github.io/mvhs-pull-up-bars/"><meta property="og:image" content="https://ebyak.github.io/mvhs-pull-up-bars/img/hero.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="Pull-up bars for MVHS"><meta property="og:description" content="A student proposal: three possible spots, shown in 3D."><meta property="og:url" content="https://ebyak.github.io/mvhs-pull-up-bars/"><meta property="og:image" content="https://ebyak.github.io/mvhs-pull-up-bars/img/hero.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,7 @@ nav{display:flex;gap:2px}nav a{padding:12px 13px;text-decoration:none;font-weigh
 @media(max-width:820px){header .in{flex-wrap:wrap;padding-bottom:0}nav{width:calc(100% + 32px);margin:0 -16px;padding:0 6px;overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:10px 11px}html{scroll-padding-top:112px}}
 </style>
 <header><div class="in"><a class="mark" href="#top"><svg viewBox="0 0 42 38" aria-hidden="true"><path d="M7 37V5M35 37V5" stroke="#fff" stroke-width="5"/><path d="M7 11H35" stroke="#ffc40c" stroke-width="4"/><path d="M4 3h6M32 3h6" stroke="#ffc40c" stroke-width="5"/></svg><span>Pull-up bars for MVHS</span></a>
-<nav aria-label="Sections"><a href="#places">Three spots</a><a href="#view">3D view</a><a href="#bars">The bars</a><a href="#cost">Cost</a></nav></div></header>
+<nav aria-label="Sections"><a href="#places">Three spots</a><a href="#view">3D view</a><a href="#bars">The bars</a><a href="#project">The project</a></nav></div></header>
 
 <style>
 .hero{background:var(--black);color:#fff;display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);position:relative;overflow:hidden}
@@ -86,14 +86,12 @@ nav{display:flex;gap:2px}nav a{padding:12px 13px;text-decoration:none;font-weigh
 </div></section>
 
 <style>
-.cost{--c0:var(--gold);--c1:#c08f00;--c2:#8f6b06;--c3:light-dark(#232823,#f4f3ee);--c4:#8b8f88;--c5:light-dark(#c3c6bf,#565b54)}
-.cost .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"ring text";align-items:center;gap:28px clamp(28px,5vw,72px)}.cost .l{grid-area:text;display:grid;gap:16px;align-content:start}
-.ring{grid-area:ring}.ring svg{display:block;width:100%;overflow:visible}.ring path{fill:none}.ring text{fill:var(--ink);font-family:Nunito,system-ui,sans-serif;font-weight:600}.ring .p{font-weight:800}.ring .m{fill:var(--dim)}.cost .l p{color:var(--dim)}.cost .l p strong{color:var(--ink)}
-.cost [data-k]{transition:opacity .2s}.cost:has(.on) [data-k]:not(.on){opacity:.3}
-
-@media(max-width:760px){.cost .in{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "ring"}}
+.proj .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:32px clamp(32px,6vw,90px);align-items:start}.proj .l{display:grid;gap:16px}.proj .l p{font-size:20px;line-height:1.45;color:var(--dim);max-width:30ch}
+.proj ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(24px,3.4vw,48px)}.proj li{border-top:4px solid var(--gold);padding-top:16px}.proj li h3{margin-bottom:4px}.proj li p{color:var(--dim)}
+@media(max-width:860px){.proj .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.proj ul{grid-template-columns:minmax(0,1fr);gap:22px}}
 </style>
-<section class="band cost" id="cost"><div class="in"><div class="l"><h2>What it could cost</h2><p><strong>This is an early estimate for both sets, not a quote.</strong> It comes from public prices and similar projects. The real price could land between $49,000 and $152,000.</p></div><div class="ring"><svg id="ring" role="img"></svg></div>
+<section class="band proj" id="project"><div class="in"><div class="l"><h2>What the project includes</h2><p>There is no final price yet. We are asking companies for quotes now.</p></div>
+<ul><li><h3>The bars</h3><p>One pull-up station and one set of parallel bars, delivered to the school.</p></li><li><h3>The ground</h3><p>Digging, a level base and concrete for the posts.</p></li><li><h3>The rubber surface</h3><p>About 855 sq ft of soft rubber under and around the bars.</p></li><li><h3>The installation</h3><p>Putting everything together and checking that it is safe to use.</p></li></ul>
 </div></section>
 
 <style>
@@ -107,25 +105,6 @@ footer{background:var(--black);color:#d5d6cf;font-size:15.5px}footer .in{display
 <script>
 {
 const $=i=>document.getElementById(i);
-const cost=[['Rubber ground',23.9],['Equipment, shipping and tax',15],['Digging, posts and assembly',14],['Reserve and insurance',12.1],['Edges, testing and site setup',11.3],['Ground prep and concrete',8.8]];
-// one ring = the whole sum, each slice is its share with its name and price right beside it
-const usd=v=>'$'+Math.round(v*1000).toLocaleString('en-US'),sum=cost.reduce((a,c)=>a+c[1],0);
-const wideL=['Rubber ground','Equipment,|shipping and tax','Digging, posts and assembly','Reserve and|insurance','Edges, testing|and site setup','Ground prep and concrete'],slimL=['Rubber|ground','Equipment,|shipping|and tax','Digging, posts and assembly','Reserve and|insurance','Edges,|testing and|site setup','Ground prep and concrete'];
-$('ring').setAttribute('aria-label','About $85,000 all together, rounded. '+cost.map(([n,v])=>n+': '+usd(v)).join('. '));
-let ringW=0;
-const drawRing=()=>{const svg=$('ring'),w=svg.parentNode.clientWidth;if(!w||w===ringW)return;ringW=w;
- const slim=w<520,fs=slim?13.5:17,ps=slim?16:20,lh=slim?17:22,g=slim?8:14,R=slim?Math.max(72,Math.min(130,(w-172)/2)):Math.min(165,(w-300)/2),sw=R*.3,r=R-sw/2,cx=w/2,cy=R+g+2*lh+4,h=cy*2;
- const pt=t=>{const a=t/sum*2*Math.PI;return `${(cx+r*Math.sin(a)).toFixed(2)} ${(cy-r*Math.cos(a)).toFixed(2)}`};let at=0,o='';
- cost.forEach(([,v],i)=>{const a=(at+v/2)/sum*2*Math.PI,s=Math.sin(a),c=Math.cos(a),lines=[...(slim?slimL:wideL)[i].split('|'),usd(v)],H=lines.length*lh;let x,top,anchor;
-  if(Math.abs(s)<.35){anchor='middle';x=cx+R*s;top=c>0?cy-R-g-H:cy+R+g}
-  else{top=cy-R*c-H/2;const near=top>cy?top-cy:top+H<cy?cy-top-H:0;anchor=s>0?'start':'end';x=cx+Math.sign(s)*(Math.sqrt(Math.max(0,R*R-near*near))+g)}
-  o+=`<g data-k="${i}"><path d="M${pt(at+.25)}A${r} ${r} 0 0 1 ${pt(at+v-.25)}" stroke-width="${sw}" style="stroke:var(--c${i})"/><text text-anchor="${anchor}" font-size="${fs}">${lines.map((l,j)=>`<tspan x="${x.toFixed(1)}" y="${(top+(j+.78)*lh).toFixed(1)}"${j===lines.length-1?` class="p" font-size="${ps}"`:''}>${l}</tspan>`).join('')}</text></g>`;at+=v});
- const ms=Math.max(13,R*.1);
- o+=`<text class="p" text-anchor="middle" x="${cx}" y="${cy}" font-size="${R*.29}">$85,000</text><text class="m" text-anchor="middle" font-size="${ms}"><tspan x="${cx}" y="${cy+ms*1.5}">all together,</tspan><tspan x="${cx}" y="${cy+ms*2.7}">rounded</tspan></text>`;
- svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=o};
-drawRing();new ResizeObserver(drawRing).observe($('ring').parentNode);
-const sec=$('cost'),lit=e=>{const k=e?.target.closest('[data-k]')?.dataset.k;sec.querySelectorAll('[data-k]').forEach(x=>x.classList.toggle('on',x.dataset.k===k))};
-sec.addEventListener('pointerover',e=>{if(e.pointerType==='mouse')lit(e)});sec.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')lit()});sec.addEventListener('click',lit);
 // side views, drawn to scale from the factory drawings (millimetres)
 const ft=m=>{const i=Math.round(m/25.4);return Math.floor(i/12)+'′'+(i%12?i%12+'″':'')};
 function side(svg,len,posts,H,bars,person,mm){const w=svg.clientWidth;if(!w)return;const k=w/(len+mm*2),h=(H+350)*k+22,X=x=>(x+mm)*k,Y=y=>h-y*k;let o='';
